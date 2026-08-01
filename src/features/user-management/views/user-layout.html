@@ -1,0 +1,39 @@
+<nav
+  class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary py-3 shadow-sm"
+>
+  <div class="container-fluid px-4">
+    <a class="navbar-brand d-flex align-items-center" href="#/dashboard">
+      <span class="badge bg-primary me-2 font-heading">B</span>
+      <span class="fw-bold font-heading text-light">B-ERP Control Center</span>
+    </a>
+    <button
+      class="navbar-toggler border-secondary"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#top-navbar"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="top-navbar">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0 ms-lg-3">
+        <li class="nav-item">
+          <a class="nav-link text-muted" href="#/dashboard"> Dashboard </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active fw-semibold text-info animate-pulse" href="#/users"> Users </a>
+        </li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-3">
+        <div class="text-end d-none d-md-block">
+          <div class="text-light small fw-bold" id="user-display-name">Administrator</div>
+          <div class="text-success small" style="font-size: 0.75rem">Role: Core Admin</div>
+        </div>
+        <button class="btn btn-outline-danger btn-sm px-3" id="logout-btn">Logout</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="container-fluid py-4 px-4 bg-dark text-light min-vh-100">{{content}}</div>

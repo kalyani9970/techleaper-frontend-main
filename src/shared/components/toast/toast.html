@@ -1,0 +1,20 @@
+<div
+  id="{{toastId}}"
+  class="toast show align-items-center {{bgClass}} {{textClass}} border-0 shadow-lg fade-in"
+  role="alert"
+  aria-live="assertive"
+  aria-atomic="true"
+>
+  <div class="d-flex">
+    <div class="toast-body">
+      <h6 class="mb-1 fw-bold">{{title}}</h6>
+      <p class="mb-0 small opacity-90">{{message}}</p>
+    </div>
+    <button
+      type="button"
+      class="btn-close {{closeButtonClass}} me-2 m-auto"
+      data-bs-dismiss="toast"
+      aria-label="Close"
+    ></button>
+  </div>
+</div>

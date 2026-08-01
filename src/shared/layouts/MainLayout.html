@@ -1,0 +1,330 @@
+<div class="d-flex min-vh-100" id="app-layout-root">
+  <!-- App Sidebar (Offcanvas on mobile, fixed sidebar on desktop) -->
+  <aside
+    class="offcanvas-lg offcanvas-start bg-white border-end sidebar-desktop-fixed d-flex flex-column"
+    tabindex="-1"
+    id="sidebarMenu"
+    aria-labelledby="sidebarMenuLabel"
+    style="width: 270px"
+  >
+    <div
+      class="offcanvas-header border-bottom px-4 d-flex justify-content-between align-items-center"
+      style="height: 75px"
+    >
+      <div class="d-flex flex-column">
+        <div class="h5 mb-0 fw-bold text-primary">Enterprise Core</div>
+        <small
+          class="text-muted text-uppercase fw-semibold"
+          style="font-size: 0.7rem; letter-spacing: 0.05em"
+          >V2.4.0</small
+        >
+      </div>
+      <button
+        type="button"
+        class="btn-close d-lg-none"
+        data-bs-dismiss="offcanvas"
+        data-bs-target="#sidebarMenu"
+        aria-label="Close"
+      ></button>
+    </div>
+
+    <div class="offcanvas-body d-flex flex-column p-0 flex-grow-1">
+      <ul class="nav flex-column p-3 flex-grow-1">
+        <li class="nav-item mb-1 sidebar-item" data-route="/dashboard">
+          <a
+            class="nav-link d-flex align-items-center gap-2 rounded text-secondary"
+            href="#/dashboard"
+          >
+            <i class="bi bi-grid fs-5"></i>
+            <span>Dashboard</span>
+          </a>
+        </li>
+        <!-- Employee Section -->
+        <li class="nav-item mb-1 sidebar-item" data-route="/employees">
+          <a
+            class="nav-link d-flex align-items-center justify-content-between text-secondary collapsed"
+            data-bs-toggle="collapse"
+            href="#employees-submenu"
+            role="button"
+            aria-expanded="false"
+            aria-controls="employees-submenu"
+          >
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-people fs-5"></i>
+              <span>Employee</span>
+            </div>
+            <i class="bi bi-chevron-down ms-auto small submenu-arrow text-muted"></i>
+          </a>
+          <div class="collapse" id="employees-submenu">
+            <ul
+              class="btn-toggle-nav list-unstyled fw-normal pb-1 small ps-4 ms-2 border-start border-secondary-subtle"
+            >
+              <li>
+                <a
+                  href="#/employees"
+                  class="nav-link text-secondary rounded py-1 px-3 sidebar-submenu-link"
+                  data-subroute="/employees"
+                >
+                  All Employees
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#/employees/departments"
+                  class="nav-link text-secondary rounded py-1 px-3 sidebar-submenu-link"
+                  data-subroute="/employees/departments"
+                >
+                  Departments
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#/employees/roles"
+                  class="nav-link text-secondary rounded py-1 px-3 sidebar-submenu-link"
+                  data-subroute="/employees/roles"
+                >
+                  Roles & Access
+                </a>
+              </li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- CRM Section -->
+        <li class="nav-item mb-1 sidebar-item" data-route="/crm">
+          <a
+            class="nav-link d-flex align-items-center justify-content-between text-secondary collapsed"
+            data-bs-toggle="collapse"
+            href="#crm-submenu"
+            role="button"
+            aria-expanded="false"
+            aria-controls="crm-submenu"
+          >
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-globe2 fs-5"></i>
+              <span>CRM</span>
+            </div>
+            <i class="bi bi-chevron-down ms-auto small submenu-arrow text-muted"></i>
+          </a>
+          <div class="collapse" id="crm-submenu">
+            <ul
+              class="btn-toggle-nav list-unstyled fw-normal pb-1 small ps-4 ms-2 border-start border-secondary-subtle"
+            >
+              <li>
+                <a
+                  href="#/crm"
+                  class="nav-link text-secondary rounded py-1 px-3 sidebar-submenu-link"
+                  data-subroute="/crm"
+                >
+                  Customers
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#/crm/leads"
+                  class="nav-link text-secondary rounded py-1 px-3 sidebar-submenu-link"
+                  data-subroute="/crm/leads"
+                >
+                  Leads
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#/crm/pipeline"
+                  class="nav-link text-secondary rounded py-1 px-3 sidebar-submenu-link"
+                  data-subroute="/crm/pipeline"
+                >
+                  Pipeline
+                </a>
+              </li>
+            </ul>
+          </div>
+        </li>
+
+        <!-- Accounts Section -->
+        <li class="nav-item mb-1 sidebar-item" data-route="/accounts">
+          <a
+            class="nav-link d-flex align-items-center justify-content-between text-secondary collapsed"
+            data-bs-toggle="collapse"
+            href="#accounts-submenu"
+            role="button"
+            aria-expanded="false"
+            aria-controls="accounts-submenu"
+          >
+            <div class="d-flex align-items-center gap-2">
+              <i class="bi bi-bank fs-5"></i>
+              <span>Accounts</span>
+            </div>
+            <i class="bi bi-chevron-down ms-auto small submenu-arrow text-muted"></i>
+          </a>
+          <div class="collapse" id="accounts-submenu">
+            <ul
+              class="btn-toggle-nav list-unstyled fw-normal pb-1 small ps-4 ms-2 border-start border-secondary-subtle"
+            >
+              <li>
+                <a
+                  href="#/accounts"
+                  class="nav-link text-secondary rounded py-1 px-3 sidebar-submenu-link"
+                  data-subroute="/accounts"
+                >
+                  Invoices
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#/accounts/payments"
+                  class="nav-link text-secondary rounded py-1 px-3 sidebar-submenu-link"
+                  data-subroute="/accounts/payments"
+                >
+                  Payments
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#/accounts/ledger"
+                  class="nav-link text-secondary rounded py-1 px-3 sidebar-submenu-link"
+                  data-subroute="/accounts/ledger"
+                >
+                  General Ledger
+                </a>
+              </li>
+              <li>
+                <a href="#/file-management" 
+                  class="nav-link text-secondary rounded py-1 px-3 sidebar-submenu-link"
+                  data-subroute="/file-management"
+                >File Management
+                </a>
+              </li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="nav-item mb-1 sidebar-item" data-route="/settings">
+          <a
+            class="nav-link d-flex align-items-center gap-2 rounded text-secondary"
+            href="#/settings"
+          >
+            <i class="bi bi-gear fs-5"></i>
+            <span>Settings</span>
+          </a>
+        </li>
+      </ul>
+
+      <div class="border-top p-3 mt-auto">
+        <div class="nav-item mb-1 sidebar-item" data-route="/help">
+          <a
+            class="nav-link d-flex align-items-center gap-2 rounded text-secondary"
+            href="#/help"
+            id="sidebar-help-btn"
+          >
+            <i class="bi bi-question-circle fs-5"></i>
+            <span>Help</span>
+          </a>
+        </div>
+        <div class="nav-item sidebar-item">
+          <a
+            class="nav-link d-flex align-items-center gap-2 rounded text-danger"
+            href="javascript:void(0)"
+            id="logout-btn"
+          >
+            <i class="bi bi-box-arrow-left fs-5"></i>
+            <span>Logout</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Contents -->
+  <div
+    class="d-flex flex-column flex-grow-1 min-vh-100 bg-light main-desktop-offset"
+    style="min-width: 0"
+  >
+    <!-- App Topbar -->
+    <header
+      class="navbar navbar-expand navbar-light bg-white border-bottom sticky-top px-4 py-3 topbar-desktop-offset shadow-sm"
+      style="height: 75px"
+    >
+      <div class="container-fluid p-0 d-flex justify-content-between align-items-center">
+        <div class="d-flex align-items-center gap-3">
+          <button
+            class="btn btn-light p-2 border"
+            type="button"
+            id="sidebar-toggle-btn"
+            title="Toggle Sidebar"
+          >
+            <i class="bi bi-list fs-5"></i>
+          </button>
+          <span class="navbar-brand mb-0 h4 text-dark fw-bold">ERP Pro</span>
+          <div class="d-none d-md-flex position-relative align-items-center" style="width: 340px">
+            <i class="bi bi-search position-absolute text-muted start-0 ms-3"></i>
+            <input
+              type="text"
+              class="form-control bg-light border-0 rounded-pill ps-5 py-2"
+              placeholder="Search data, reports, or employees..."
+              id="topbar-search-input"
+              style="font-size: 0.9rem"
+            />
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+          <a
+            href="javascript:void(0)"
+            class="text-secondary text-decoration-none fw-semibold small d-none d-md-inline"
+            id="topbar-support-btn"
+            >Support</a
+          >
+
+          <button
+            class="btn btn-light rounded-circle position-relative p-2"
+            id="topbar-notifications-btn"
+            title="Notifications"
+            style="width: 40px; height: 40px"
+          >
+            <i class="bi bi-bell"></i>
+            <span
+              class="position-absolute top-0 start-100 translate-middle p-1 bg-danger border border-light rounded-circle"
+              id="notif-dot"
+              style="margin-top: 10px; margin-left: -10px"
+            ></span>
+          </button>
+
+          <button
+            class="btn btn-light rounded-circle p-2"
+            id="topbar-messages-btn"
+            title="Messages"
+            style="width: 40px; height: 40px"
+          >
+            <i class="bi bi-chat-dots"></i>
+          </button>
+
+          <button
+            class="btn btn-light rounded-circle p-2 d-none d-sm-flex align-items-center justify-content-center"
+            id="topbar-apps-btn"
+            title="Apps Menu"
+            style="width: 40px; height: 40px"
+          >
+            <i class="bi bi-grid-3x3-gap"></i>
+          </button>
+
+          <button
+            class="btn p-0 rounded-circle border-0 overflow-hidden"
+            id="topbar-profile-btn"
+            title="User Profile"
+          >
+            <img
+              src="/src/assets/avatar.png"
+              alt="User Profile"
+              class="rounded-circle border"
+              style="width: 40px; height: 40px; object-fit: cover"
+            />
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Dynamic Content Mount -->
+    <main class="flex-grow-1 p-4">{{content}}</main>
+  </div>
+</div>
